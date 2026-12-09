@@ -1,13 +1,13 @@
 <div align="center">
 
-# 🎬 ml-clipes-bot
+# ml-clipes-bot
 
 ```
 $ node bot.js --ref BB11-XXXXX
 [ref] 214 SKUs carregados do CSV
 [skip] 87 já têm clipe
-[up]  MLB•••••••  clip ✔   (128/214)
-[err] MLB•••••••  anúncio não abriu → próximo
+[up]  MLB•••••••  clip ok   (128/214)
+[err] MLB•••••••  anúncio não abriu -> próximo
 ```
 
 **Bot que sobe clipes de vídeo em massa nos anúncios do Mercado Livre.**
@@ -29,10 +29,10 @@ Clipes aumentam a conversão de anúncio, mas subir vídeo um por um em milhares
 
 ```
  referência ──► CSV de SKUs ──► para cada anúncio:
-                                  ├─ já tem clipe?  → pula (ja-tem-clips.txt)
-                                  ├─ já processado? → pula (processados.txt)
-                                  ├─ abre editor    → upload do vídeo
-                                  └─ falhou?        → loga em erros.txt e segue
+                                  ├─ já tem clipe?  -> pula (ja-tem-clips.txt)
+                                  ├─ já processado? -> pula (processados.txt)
+                                  ├─ abre editor    -> upload do vídeo
+                                  └─ falhou?        -> loga em erros.txt e segue
 ```
 
 - **Resiliente:** quando um anúncio não abre, o bot pula e segue para o próximo. Rodadas longas não morrem por um erro.
@@ -42,7 +42,7 @@ Clipes aumentam a conversão de anúncio, mas subir vídeo um por um em milhares
 
 ## `> lore`
 
-O SSD onde o bot vivia **queimou**. 💀 O bot foi recriado do zero a partir dos logs e do histórico, mais robusto que o original.
+O SSD onde o bot vivia **queimou**. O bot foi recriado do zero a partir dos logs e do histórico, mais robusto que o original.
 
 ## `> stack`
 
@@ -50,4 +50,4 @@ O SSD onde o bot vivia **queimou**. 💀 O bot foi recriado do zero a partir dos
 
 ---
 
-<sub>🔒 vitrine · código privado porque opera em conta real de vendedor.</sub>
+<sub>vitrine · código privado porque opera em conta real de vendedor.</sub>
